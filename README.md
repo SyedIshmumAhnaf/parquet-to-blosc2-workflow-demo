@@ -79,7 +79,7 @@ The demo covers these workflow paths:
 
 ## Example benchmark output
 
-This example comes from a local run recorded in `results/benchmark_summary.csv`.
+These numbers come from a local run. Re-running `make demo` regenerates `results/benchmark_summary.csv` with your own environment's numbers.
 
 | Step | Output | Seconds | Size MB |
 | --- | --- | ---: | ---: |

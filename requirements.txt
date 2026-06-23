@@ -2,5 +2,3 @@ blosc2[parquet]
 pandas
 pyarrow
 numpy
-jupyter
-matplotlib

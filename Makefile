@@ -1,4 +1,4 @@
-PYTHON ?= python
+PYTHON ?= python3
 ROWS ?= 100000
 
 .PHONY: help install generate workflow validate demo clean
