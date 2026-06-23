@@ -39,7 +39,7 @@ Generated data and Blosc2 outputs are intentionally ignored by Git because they 
 ## Setup
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 make install
 ```
