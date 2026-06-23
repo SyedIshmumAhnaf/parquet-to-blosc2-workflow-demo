@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local-only project notes
+_local/
+
+# Generated data and Blosc2 outputs
+data/*
+!data/.gitkeep
+*.b2z
+*.b2d/
+*.parquet
+
+# Benchmark/runtime outputs
+results/*
+!results/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
